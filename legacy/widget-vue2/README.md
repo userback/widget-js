@@ -25,7 +25,7 @@ You can access the Userback api via the `Vue.prototype.$userback` object:
 ```
 
 ## Nuxt
-We also support the Nuxt framework and have an [example](https://github.com/userback/widget-js/tree/develop/examples/nuxt2) of it's usage within a project.
+We also support the Nuxt framework and have an [example](https://github.com/userback/widget-js/tree/809d9b8b2c61c41b918b3b77328a2cea04ceed37/examples/nuxt2) of its usage within a project.
 
 ``` javascript
 // plugins/userback.client.js

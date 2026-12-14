@@ -63,21 +63,6 @@ test('Userback Vue2 Widget loads and can be opened', async ({ page }) => {
     await expect(page.locator('text="Send feedback"')).toHaveCount(1);
 });
 
-test('Userback Nuxt2 Widget loads and can be opened', async ({ page }) => {
-    // Error Handling
-    page.on('pageerror', (err) => { console.error(err.message); });
-    page.on('console', (message) => { console.log(message); });
-
-    await page.goto('http://example-nuxt2:3000/');
-
-    // Open the userback widget
-    await (await page.waitForSelector(FEEDBACK_BTN)).click();
-
-    // Check for pop-up content
-    await expect(page.locator('div.userback-controls')).toHaveCount(1);
-    await expect(page.locator('text="Send feedback"')).toHaveCount(1);
-});
-
 test('Userback Nuxt3 Widget loads and can be opened', async ({ page, browserName }) => {
     test.skip(browserName === 'webkit', 'An error causing safari not to load the userback widget??'); // @FIXME
 

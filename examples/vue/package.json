@@ -10,12 +10,12 @@
   },
   "dependencies": {
     "@userback/vue": "^0.3.9",
-    "vue": "^3.3.4"
+    "vue": "^3.5.47"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^3.2.0",
-    "typescript": "^4.9.5",
-    "vite": "^3.2.7",
-    "vue-tsc": "^0.38.9"
+    "@vitejs/plugin-vue": "^6.1.0",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.0",
+    "vue-tsc": "^3.4.0"
   }
 }

@@ -42,5 +42,12 @@
     "typedoc": "^0.23.28",
     "typescript": "^4.9.5"
   },
+  "resolutions": {
+    "ajv@8.11.0": "8.20.0",
+    "compression@1.7.4": "1.8.2",
+    "minimatch@3.1.2": "3.1.5",
+    "postcss@8.4.31": "8.5.35",
+    "tar@^7.4.0": "8.1.8"
+  },
   "packageManager": "yarn@3.2.2"
 }
